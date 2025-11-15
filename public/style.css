@@ -1,0 +1,106 @@
+body {
+  font-family: monospace;
+  padding: 8px;
+}
+
+h3{
+  font-size:10px;
+  font-style:italic;
+}
+exceltable, th, td {
+  border:1px dashed black;
+  color: black;
+}
+
+th:first-child, td:first-child {
+  width: 150px; /* Adjust the width as per your needs */
+  text-align:center;
+}
+
+img {
+  height: 100%;
+  width: 100%;
+  
+}
+
+/* Add styling for the image grid */
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); /* Adjust number of columns */
+  gap: 10px; /* Space between images */
+  margin-top: 10px;
+  
+}
+
+.image-grid img {
+  width: 100%; /* Makes sure images are responsive */
+  height: auto;
+  border: 1px solid black; /* Optional: add a border around the images */
+}
+
+
+.container {
+  display: flex; /* Use flexbox to place the sections side by side */
+}
+
+.section {
+  width: 48%; /* Each section takes up 48% of the container width */
+  padding: 20px;
+  box-sizing: border-box; /* Ensures padding doesn't affect the width */
+}
+
+.section-one {
+}
+
+.section-two {
+  background-color: blue;
+color:white;}
+
+.scroll-content {
+  height: 500px; /* Set height for the scrollable area */
+  overflow-y: auto; /* Enable vertical scroll */
+  padding: 10px;
+ 
+}
+
+.bottom-text{
+  position: fixed;
+  bottom:20px;
+  left:20px;
+  font-size: 10px;
+  color:#D805FF;
+}
+
+.fixed-btn {
+  font-family: monospace;
+  position: fixed; /* Fix the button at the specified position */
+  bottom: 20px; /* Distance from the bottom */
+  right: 20px; /* Distance from the right */
+  width: 200px; /* Button width */
+  height: 200px; /* Button height */
+  background-color: #2CFF05; /* Button color */
+  color: white; /* Text color */
+  border: 1px solid white; /* Remove default border */
+  border-radius: 50%; /* Make it a circle */
+  font-size: 18px; /* Text size (you can adjust as needed) */
+  display: flex; /* Use flexbox to center the content */
+  justify-content: center;
+  align-items: center;
+  cursor: pointer; /* Show pointer on hover */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Optional: shadow effect */
+  transition: background-color 0.3s ease; /* Optional: smooth background transition */
+}
+
+.fixed-btn:hover {
+  background-color: #D805FF; /* Change color on hover */
+}
+
+
+.users ul {
+  list-style: none;
+  padding: 0;
+}
+
+.users li {
+  color:white;
+}
